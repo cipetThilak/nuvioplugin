@@ -1,0 +1,25 @@
+{ 
+    "id": "testprovider",
+  "name": "testprovider",
+  "version": "1.0.0",
+  "description": "A test plugin showing fake movie names and quality - no real streams",
+  "author": "dummy",
+  "scrapers":
+    [
+  {
+    "id": "testprovider",
+    "name": "Test Provider",
+    "description": "A test plugin showing fake movie names and quality - no real streams",
+    "version": "1.0.0",
+    "author": "YourName",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/testprovider.js",
+    "enabled": true,
+    "logo": "https://img.icons8.com/color/96/test-tube.png",
+    "contentLanguage": ["en"],
+    "formats": ["mp4"],
+    "limited": false,
+    "supportsExternalPlayer": false
+  }
+]
+}
