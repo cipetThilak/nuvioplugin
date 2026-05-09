@@ -12,5 +12,8 @@
   "type": "commonjs",
   "devDependencies": {
     "esbuild": "^0.28.0"
+  },
+  "dependencies": {
+    "cheerio-without-node-native": "^0.20.2"
   }
 }
