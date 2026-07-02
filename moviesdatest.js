@@ -22,10 +22,12 @@
 // For local testing, pass the movie TITLE directly (not TMDB ID)
 // ─────────────────────────────────────────────────────────────
 
-var provider = require('./providers/moviesda.js');
+// var provider = require('./providers/moviesda.js');
+var provider = require('./providers/Isaidub.js');
+
 
 // ── Change these to test different movies ──────────────────────
-var TEST_TITLE     = 'Happy Raj';   // movie title directly
+var TEST_TITLE     = 'Mortal Kombat II';   // movie title directly
 var TEST_MEDIATYPE = 'movie';
 // ──────────────────────────────────────────────────────────────
 
@@ -38,12 +40,12 @@ provider.getStreams(TEST_TITLE, TEST_MEDIATYPE, null, null)
     if (!streams || streams.length === 0) {
       console.log('');
       console.log('⚠️  0 streams returned. Possible reasons:');
-      console.log('   1. moviesda19.com is blocking your PC IP (403)');
-      console.log('      → This is normal. Test on phone via Nuvio instead.');
-      console.log('   2. Movie title slug did not match any URL');
-      console.log('      → Try a different title or check the site manually.');
-      console.log('   3. Page HTML structure changed');
-      console.log('      → Check console logs above for clues.');
+      // console.log('   1. moviesda19.com is blocking your PC IP (403)');
+      // console.log('      → This is normal. Test on phone via Nuvio instead.');
+      // console.log('   2. Movie title slug did not match any URL');
+      // console.log('      → Try a different title or check the site manually.');
+      // console.log('   3. Page HTML structure changed');
+      // console.log('      → Check console logs above for clues.');
     } else {
       console.log('✅ Found ' + streams.length + ' stream(s):');
       console.log('');

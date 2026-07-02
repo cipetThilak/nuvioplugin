@@ -10799,11 +10799,11 @@ var require_cheerio_without_node_native = __commonJS({
   }
 });
 
-// src/moviesda/index.js
+// src/Moviesda/index.js
 var cheerio = require_cheerio_without_node_native();
 var TMDB_API_KEY = "1b3113663c9004682ed61086cf967c44";
 var TMDB_BASE_URL = "https://api.themoviedb.org/3";
-var MAIN_URL = "https://moviesda19.com";
+var MAIN_URL = "https://moviesda32.com";
 var HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
   "Referer": MAIN_URL + "/",

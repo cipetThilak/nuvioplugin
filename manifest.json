@@ -35,6 +35,21 @@
       "formats": ["mp4"],
       "limited": false,
       "supportsExternalPlayer": false
+    },
+    {
+      "id": "Isaidub",
+      "name": "Isaidub",
+      "description": "A test plugin for isaidub",
+      "version": "1.0.0",
+      "author": "YourName",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "providers/Isaidub.js",
+      "enabled": true,
+      "logo": "https://img.icons8.com/color/96/test-tube.png",
+      "contentLanguage": ["Ta"],
+      "formats": ["mp4"],
+      "limited": false,
+      "supportsExternalPlayer": false
     }
   ]
 }
